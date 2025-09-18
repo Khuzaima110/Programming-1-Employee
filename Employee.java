@@ -10,7 +10,7 @@ public class Employee{
     private boolean onLeave;
     private double hourlyWage;
     private double unpaidHours;
-
+    
     public Employee(String fullname, int yearOfBirth, double hourlyWage){
         this.fullname = fullname;
         this.yearOfBirth = yearOfBirth;
@@ -31,6 +31,7 @@ public class Employee{
      */
     public boolean canDrive(){
         int age = calculateAge(2025);
+        
         // to be completed
     }
 
@@ -48,3 +49,6 @@ public class Employee{
         // to be completed
     }
 }
+
+setFullname employee= John Deere
+getFullname=employee
